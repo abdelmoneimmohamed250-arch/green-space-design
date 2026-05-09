@@ -1,0 +1,38 @@
+{
+  "products": [
+    { "id": 1, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/img-1.jpg.jpeg"] },
+    { "id": 2, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/img-2.jpg.jpeg"] },
+    { "id": 3, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/img-3.jpg.jpeg"] },
+    { "id": 4, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/الديكورات الداخلية.webp"] },
+    { "id": 5, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تصميم وتنفيذ الاحواض الزراعية.webp"] },
+    { "id": 6, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/احواض فايبر جلاس جاهز.webp"] },
+    { "id": 7, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-بجدة-ومكة-3-768x768-1.webp"] },
+    { "id": 8, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-بجدة-ومكة-21-768x768.webp"] },
+    { "id": 9, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-بجدة-ومكة-22-768x768-1.webp"] },
+    { "id": 10, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/توريد عشب صناعى-1.webp"] },
+    { "id": 11, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-بجدة-ومكة-26-768x768-1.webp"] },
+    { "id": 12, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-بجدة-ومكة-66-768x566-1-600x566.webp"] },
+    { "id": 13, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/توريد عشب صناعى-1.webp"] },
+    { "id": 14, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/مهم.png"] },
+    { "id": 15, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تصميم وتنفيذ الاحواض الزراعية.webp"] },
+
+    { "id": 16, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-بجدة-ومكة-46.webp"] },
+    { "id": 17, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-بجدة-ومكة-21-768x768.webp"] },
+    { "id": 18, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/توريد عشب صناعى-1.webp"] },
+    { "id": 19, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/الديكورات الداخلية.webp"] },
+    { "id": 20, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تصميم وتنفيذ الاحواض الزراعية.webp"] },
+    { "id": 21, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/عشب طبيبعى وشركات رى.webp"] },
+    { "id": 22, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/توريد عشب صناعى-1.webp"] },
+    { "id": 23, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/مهم.png"] },
+    { "id": 24, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/توريد عشب صناعى-1.webp"] },
+    { "id": 25, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/عشب طبيعي وشركات ري.webp"] },
+    { "id": 26, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/مهم.webp"] },
+    { "id": 27, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/img-2.jpg"] },
+    { "id": 28, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/img-3.jpg"] },
+    { "id": 29, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-جدة-30-ومكة-600x600.webp"] },
+    { "id": 30, "title": "", "description": "", "category": "", "brand": "", "price": "", "rating": "", "images": ["/assets/images/تنسيق-حدائق-جدة-66-ومكة-768x566-1-600x.webp"] }
+  ],
+  "total": 30,
+  "skip": 0,
+  "limit": 30
+}
